@@ -15,25 +15,27 @@ export const meta = {
   cvFile: "/assets/cv/dhouha-ben-rhouma-cv.pdf", // Put your CV in public/assets/cv/ and set filename here
   ogUrl: "[PLACEHOLDER: your deployed Vercel URL]",
   availableFrom: "[Februrary 2027]",
-  formspreeId: "[PLACEHOLDER-FORMSPREE-ID]", // sign up at formspree.io for free email notifications
+  formspreeId: "xbgoyepp", 
 };
 
 export const projects = [
   {
     id: "llm",
-    problem: "[PLACEHOLDER — 1 sentence: what problem does this LLM project address?]",
-    title: "University LLM Project",
+    problem: "Purchase-order approvals stall on manual reviews, while stateless AI pipelines lack pause-and-resume manager sign-off, auditable state recovery, and deterministic fallbacks when LLM parsing fails.",
+    title: "Autonomous Purchase Order Approval Agent",
     description:
-      "[PLACEHOLDER — 2–3 sentences. What does it do, what problem does it solve, what did you learn?] Team of [N]. My role: [PLACEHOLDER — your specific contribution].",
+      "Built an automated purchase order system using LangGraph, FastAPI, and PostgreSQL to validate vendor quotes with AI. Integrated n8n to send real-time Discord alerts whenever high-value purchases require human manager approval.",
     tags: [
       { label: "Python", type: "dev" },
+      { label: "LangGraph", type: "dev" },
+      { label: "n8n", type: "dev" },
+      { label: "GitHub", type: "dev" },
       { label: "LLM", type: "dev" },
       { label: "Research", type: "biz" },
     ],
-    badge: "In development",
-    image: null, // e.g. "/assets/images/proj-llm.png"
+    image: "/assets/images/proj-llm-purchase-agent.png",
     imageAlt: "Screenshot of the LLM project interface",
-    link: "https://github.com/dhouha-ben-rhouma", // Paste your GitHub or Google Drive link here
+    link: "https://github.com/dhouha-ben-rhouma/Autonomous-Purchase-Order-Approval-Agent", // Paste your GitHub or Google Drive link here
     linkLabel: "View on GitHub →", // or "View on Drive →"
   },
   {
@@ -53,19 +55,21 @@ export const projects = [
     linkLabel: "View Prototype →",
   },
   {
-    id: "website",
-    problem: "[PLACEHOLDER — what need did this website address?]",
-    title: "[PLACEHOLDER: Website project name]",
+    id: "llm",
+    problem: "Naive LLM agent loops blindly retry failed actions, stall on operating room conflicts, and corrupt shared patient records under concurrent requests.",
+    title: "Multi-Agent System for Smart Hospital Scheduling",
     description:
-      "[PLACEHOLDER — 2–3 sentences describing the website, what it does, and your role.] University assignment. My role: full-stack development.",
+      "A multi-agent LLM system (Planner, Worker, Critic) that schedules surgery patients into hospital rooms, with safety checks, backtracking, preemption, caching and thread-safe CSV operations.",
     tags: [
-      { label: "HTML / CSS / JS", type: "dev" },
-      { label: "canva", type: "biz" },
-      { label: "Bootstrap", type: "dev" },
+      { label: "python ", type: "dev" },
+      { label: "Data", type: "dev" },
+      { label: "LLM", type: "dev" },
+      { label: "Backtracking", type: "dev" }, 
+      { label: "research", type: "biz" },
     ],
     image: null, // "/assets/images/proj-website.png"
-    imageAlt: "Screenshot of the university website project",
-    link: "https://github.com/dhouha-ben-rhouma/UberCeuillette", 
+    imageAlt: "Screenshot of the university llm project",
+    link: "https://github.com/dhouha-ben-rhouma/surgery-scheduling-multi-agent", 
     linkLabel: "View Project →",
   },
 ];
@@ -186,7 +190,10 @@ export const skillGroups = [
   {
     label: "Development",
     color: "dev",
-    pills: ["Python", "FastAPI", "JavaScript", "React", "Node.js", "HTML / CSS", "Tailwind", "Bootstrap", "WordPress", "C / C++", "Java"],
+    pills: [
+      "Python", "FastAPI", "JavaScript", "React", "Node.js", "HTML / CSS", "Tailwind", "Bootstrap", "WordPress", "C / C++", "Java" , 
+      "n8n" , "LangGraph" , "GitHub" 
+    ],
   },
   {
     label: "Business & Systems",
@@ -229,12 +236,12 @@ export const howSteps = [
 ];
 
 export const galleryItems = [
-  { id: "g1", src: "assets/images/creative/poster event 'TikTalks'.png", alt: "Social media post design", large: true },
+  { id: "g1", src: "assets/images/creative/Join Us.png", alt: "Social media post design" },
   { id: "g2", src: "assets/images/creative/IEEE logo.png", alt: "IEEE logo" },
-  { id: "g3", src: "assets/images/creative/[PLACEHOLDER-image-3].jpg", alt: "Short-form video thumbnail" },
-  { id: "g4", src: "assets/images/creative/[PLACEHOLDER-image-4].jpg", alt: "Canva design example" },
-  { id: "g5", src: "assets/images/creative/[PLACEHOLDER-image-5].jpg", alt: "Creative work sample" },
-  { id: "g6", src: "assets/images/creative/[PLACEHOLDER-image-6].jpg", alt: "Creative work sample 2" },
+  { id: "g3", src: "assets/images/creative/coffee.jpg", alt: "Short-form video thumbnail" },
+  { id: "g4", src: "assets/images/creative/cold_fan.jpg", alt: "Canva design example" },
+  { id: "g5", src: "assets/images/creative/logo BUILDease construction.jpg", alt: "Creative work sample" },
+  { id: "g6", src: "assets/images/creative/poster event 'TikTalks'.png", alt: "Creative work sample 2" },
 ];
 
 export const services = [

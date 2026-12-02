@@ -37,7 +37,7 @@ export default function Header({ theme, toggleTheme }) {
     <>
       <header className={`site-header glass ${scrolled ? 'scrolled' : ''}`} role="banner">
         <a href="#hero" className="logo" aria-label={`${meta.name} — back to top`}>
-          Dhouha.dev
+          Dhouha.studio
         </a>
 
         <nav className="site-nav hidden lg:block" aria-label="Main navigation">
